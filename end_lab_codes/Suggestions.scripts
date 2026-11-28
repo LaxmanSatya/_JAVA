@@ -1,0 +1,29 @@
+Important Lab Exam Revision
+These are the important concepts to remember from all 15 programs.
+No.	Topic	Important syntax
+1	Constructor	Employee()
+2	List, Palindrome	ArrayList, reverse()
+3	String	length(), substring()
+4	Protected	extends
+5	Composition	Object inside another class
+6	Hierarchical inheritance	extends, super()
+7	Abstraction	abstract
+8	Lambda	->
+9	Aggregation	Passing object
+10	Exceptions	try, catch
+11	Set	HashSet, TreeSet
+12	Comparable	compareTo()
+13	Stream API	stream(), filter()
+14	Optional	Optional.of()
+15	Modern Java	sealed, var
+
+My suggestion for your practical exam
+Give extra practice to these five programs:
+1. Program 6: Hierarchical Inheritance
+2. Program 7: Abstraction
+3. Program 10: Exception Handling
+4. Program 12: Comparable
+5. Program 13: Stream API
+These help you understand several important Java concepts.
+
+One important tip: Don't just memorize the code. Try changing the input values and executing each program yourself. That will help you answer viva questions too.

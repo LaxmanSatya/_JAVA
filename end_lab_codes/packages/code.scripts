@@ -1,0 +1,43 @@
+4. Protected Access Modifier – Outside Package
+Question: Access protected members outside a package using inheritance.
+
+Create two packages.
+
+-----------------------------------------------------------
+
+# File 1: A.java
+
+package pack1;
+
+public class A {
+    protected int num = 100;
+}
+
+
+# File 2: B.java
+
+package pack2;
+
+import pack1.A;
+
+class B extends A {
+
+    public static void main(String[] args) {
+
+        B obj = new B();
+
+        System.out.println(obj.num);
+    }
+}
+
+-----------------------------------------------------------------
+
+Output
+100
+
+-----------------------------
+
+Explanation
+1. Class A contains a protected variable.
+2. Class B extends A.
+3. Because of inheritance, B can access the protected variable outside the package.

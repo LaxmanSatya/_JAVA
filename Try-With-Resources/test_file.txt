@@ -1,0 +1,8 @@
+import java.io.FileInputStream;
+
+public class ForgotClose{
+    static String file = "test_file.txt";
+    public static void main(String[] args) {
+      FileInputStream iostream = new FileInputStream(ForgotClose.file);  
+    }
+}
